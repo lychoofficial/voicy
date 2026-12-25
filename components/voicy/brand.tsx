@@ -38,7 +38,6 @@ export function VoicyLogo({
       <VoicyMark tone={tone} className="size-7" />
       <span className={cn('text-[1.35rem] font-semibold tracking-[-0.055em]', wordClassName)}>
         Voicy
-        <span aria-hidden className="mb-[1px] ml-0.5 inline-block size-[5px] rounded-full bg-terracotta" />
       </span>
     </span>
   )
