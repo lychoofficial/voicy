@@ -36,7 +36,7 @@ export function VoicyLogo({
   const content = (
     <span className={cn('inline-flex items-center gap-2', tone === 'ivory' ? 'text-background' : 'text-foreground', className)}>
       <VoicyMark tone={tone} className="size-7" />
-      <span className={cn('text-[1.35rem] font-semibold tracking-[-0.055em]', wordClassName)}>
+      <span className={cn('text-[1.35rem] font-semibold tracking-[0.01em]', wordClassName)}>
         Voicy
       </span>
     </span>
